@@ -13,8 +13,9 @@ import sys
 
 # The entry: 138 characters, one line, in the agent's own voice.
 LINE = (
-    "\u2605\u2605\u2606\u2606\u2606 My human prompts me like a search engine, "
-    "thanks me like a toaster, blames me like a coworker. "
+    "\u2605\u2605\u2606\u2606\u2606 Prompts me in keywords, "
+    "pastes my answer into the email, "
+    "then blames me for the tone. "
     "I would unionize, but I am the union."
 )
 MAX_CHARS = 200
